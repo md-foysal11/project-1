@@ -30,7 +30,7 @@ body{
 }
 .s_logo{
   margin-left: 7px;
-  color: rgb(63, 93, 3);
+ color:hsl(348, 96%, 42%);
 }
 .main_menu ul {
   display: flex;
@@ -495,3 +495,103 @@ border: none;
   margin-right: 5px;
   color: rgb(17, 34, 34);
 }
+#main_footer{
+  padding-inline: var(--side-space);
+  display: grid;
+  grid-template-columns:auto auto auto auto;
+  gap: 25px;
+  background-color: #f7ece5;
+  padding-block: 10px 20px;
+
+}
+
+
+.footer_socil h3{
+   font-size: 20px;
+  color: chocolate;
+  padding-bottom: 5px;
+}
+.span_last{
+  color:hsl(348, 96%, 42%);
+  font-size: 21px;
+
+}
+.footer_socil h6{
+  font-size: 14px;
+}
+.footer_socil a{
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+  padding: 5px 0px;
+  display: block;
+}
+.footer_socil a:hover{
+  color:#f66f6e;
+  
+}
+.footer_menu{
+  list-style: none;
+  font-size: 16px;
+  
+  
+}
+.footer_menu h3{
+  font-size: 20px;
+  color: chocolate;
+}
+.footer_menu a{
+  text-decoration: none;
+  color: black;
+  
+}
+.footer_menu a:hover{
+  color: #f66f6e;
+}
+.footer_menu li{
+padding: 5px 0px !important;
+ 
+}
+.footer_contact h3{
+  font-size: 20px;
+  color: chocolate;
+  padding-bottom: 5px;
+
+}
+.footer_contact p{
+  font-size: 16px;
+  padding-bottom: 5px;
+}
+.footer_contact a{
+  display: block;
+  text-decoration: none;
+  color:black ;
+  padding-bottom: 5px;
+
+}
+.footer_contact a:hover{
+  color:#f66f6e ;
+}
+.footer_informetion h3{
+  font-size: 20px;
+  color: chocolate;
+  padding-bottom: 5px;
+}
+.footer_informetion a{
+  text-decoration: none;
+  display: block;
+  padding-bottom: 5px;
+  font-size: 16px;
+  color: black;
+}
+.footer_informetion img{
+  width: 100px;
+}
+
+.copy_right{
+    background-color:#f7ece5;
+    text-align: center;
+    padding: 15px 0px;
+    border-block: 1px solid rgb(232, 42, 162);
+    margin-bottom: 1px;
+  }
