@@ -731,3 +731,63 @@ padding: 5px 0px !important;
   margin-left: 10px;
   font-size: 16px;
 }
+
+#about_service{
+  padding-inline: var(--side-space);
+  background-color: rgb(247, 236, 229);
+  background-clip: content-box;
+  margin-block: 50px;
+
+}
+#about_service h2{
+  font-size: 40px;
+  font-weight: 600;
+  line-height: 40px;
+  color: black;
+  padding-inline: 28px;
+  padding-top: 20px;
+
+}
+#about_service p{
+  font-size: 18px;
+  font-weight: 400;
+  color: black;
+  padding-left: 28px !important;
+  line-height: 35px;
+}
+.about_service{
+  display: grid;
+  grid-template-columns: auto auto auto;
+  gap: 20px;
+  padding-inline: 25px;
+  margin-top: 20px; 
+  padding-bottom: 50px;
+ 
+}
+.about_items{
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background-color: white;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.about_farvicon{
+  border: 2px solid #ddd;
+  padding: 10px;
+  background-color: #f4ecea;
+  color: rgb(150, 70, 48);
+  margin-left: 10px;
+  margin-block: 10px;
+  border-radius: 10px;
+}
+.about_farvicon i{
+  font-size: 20px;
+}
+.about_card_text h4{
+   
+font-size: 20px;
+font-weight:500;
+color: black;
+
+}
