@@ -757,7 +757,7 @@ padding: 5px 0px !important;
 }
 .about_service{
   display: grid;
-  grid-template-columns: auto auto auto;
+  grid-template-columns: 1fr 1fr 1fr;
   gap: 20px;
   padding-inline: 25px;
   margin-top: 20px; 
@@ -789,5 +789,49 @@ padding: 5px 0px !important;
 font-size: 20px;
 font-weight:500;
 color: black;
+}
+#about_work{
+  padding-inline: var(--side-space);
+}
+.about_work_collam{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+  margin-block: 20px;
+  
+}
+.about_work_cards{
+  background-color: white;
+  padding-inline: 20px;
+  padding-block: 30px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  border-radius: 20px;
 
+}
+.about_work_cards .fa-eye ,.about_work_cards .fa-message{
+  background-color: #f4ecea;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 50px;
+  height: 50px;
+  padding: 0;
+  line-height: 1;
+  border-radius: 12px;
+  margin-bottom: 15px;
+  font-size: 22px;
+  color: #852807;
+}
+.about_work_cards h4{
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 28px;
+}
+.about_work_cards p{
+  font-size: 16px;
+  line-height: 18 px;
+  margin-top: 8px;
+  color: rgb(85, 67, 62);
 }
