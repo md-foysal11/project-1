@@ -835,3 +835,98 @@ color: black;
   margin-top: 8px;
   color: rgb(85, 67, 62);
 }
+#about_team {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 60px var(--side-space);
+}
+
+#abouta_team{
+  padding-inline: var(--side-space);
+}
+.about_team_list{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  justify-content: center;
+  gap: 30px;
+  margin-block: 50px 50px;
+
+}
+
+.about_team_card{
+  position: relative;
+  overflow: hidden;
+   border-radius: 16px;
+}
+.about_team_card img{
+ 
+  height:436.263px;
+  width:327.2px;
+  transition: transform 0.6s ease;
+  object-fit: cover;
+  display: block;
+}
+.about_team_card img:hover {
+ transform: scale(1.04);
+}
+.about_team_ilfo{
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 1;
+}
+.about_team_ilfo h4{
+  color: white;
+}
+.about_team_ilfo p{
+  color: #ddd;
+}
+#about_team_spain{
+  padding-inline: var(--side-space);
+  margin-block: 40px 50px;
+
+}
+.spain_header {
+  font-size: 19px;
+  line-height: 18 px;
+ margin-bottom: 8px;
+  color: rgb(124, 31, 6);
+}
+.about_team_sp_card{
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px,1fr));
+  justify-content: center;
+  gap: 30px;
+  
+
+}
+.About_spain_card img{
+  height:436.263px;
+  width:327.2px;
+  object-fit: cover;
+  display: block;
+  
+  transition: transform 0.6s ease;
+}
+.About_spain_card img:hover{
+  transform: scale(1.04);
+}
+.About_spain_card{
+  position: relative;
+  overflow: hidden;
+  border-radius: 16px;
+
+}
+.about_card_spain_info{
+  position: absolute;
+  bottom: 10px;
+  left: 10px;
+  z-index: 1;
+}
+.about_card_spain_info h4{
+  color: white;
+
+}
+.about_card_spain_info p  {
+   color: #ddd;
+}
