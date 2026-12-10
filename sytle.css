@@ -931,13 +931,9 @@ color: black;
    color: #ddd;
 }
 #about_map{
-padding-inline: var(--side-space);
-display: grid;
-grid-template-columns: repeat(auto-fill,minmax(400px,1fr));
-gap: 20px !important;
-}
-#about_map h2{
-  font-size: 24px;
-  margin-block: 25px 15px;
-
+  padding-inline: var(--side-space);
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(320px,1fr));
+  gap: 20px;
+  margin-block: 40px;
 }
